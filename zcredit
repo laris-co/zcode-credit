@@ -702,6 +702,7 @@ def main():
     mp = sub.add_parser("mint")
     mp.set_defaults(fn=cmd_mint)
     sp = sub.add_parser("serve")
+    sp.add_argument("--port", type=int, default=8231)
     sp.add_argument("--host", default="127.0.0.1",
                     help="bind address (use 0.0.0.0 for Docker-based clients like 9router)")
     sp.set_defaults(fn=cmd_serve)
