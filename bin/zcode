@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# zcode — standalone wrapper for the source-built ZCode CLI (zai-org/ZCode).
+# Shares the desktop app's Z.ai login in ~/.zcode and its builtin provider config.
+set -euo pipefail
+
+ZCODE_APP="${ZCODE_APP:-/Applications/ZCode.app}"
+ZCODE_SRC="${ZCODE_SRC:-$HOME/zcode-build}"
+NODE_BIN="${NODE_BIN:-$(command -v node)}"
+
+export ZCODE_BUILTIN_PROVIDER_CONFIG_FILE="$ZCODE_APP/Contents/Resources/config/provider/zcode-builtin.json"
+exec "$NODE_BIN" "$ZCODE_SRC/apps/zcode-cli/packages/cli/dist/zcode.cjs" "$@"

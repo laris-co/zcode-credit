@@ -1,0 +1,17 @@
+{
+  "provider": {
+    "zcredit": {
+      "npm": "@ai-sdk/anthropic",
+      "name": "Z.ai via zcredit",
+      "options": {
+        "baseURL": "http://127.0.0.1:8231/api/anthropic",
+        "apiKey": "zcredit"
+      },
+      "models": {
+        "GLM-5.3-Flash": { "name": "GLM-5.3-Flash (claimed credit)" },
+        "GLM-5.4": { "name": "GLM-5.4" },
+        "GLM-5.3": { "name": "GLM-5.3" }
+      }
+    }
+  }
+}

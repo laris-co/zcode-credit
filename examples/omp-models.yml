@@ -1,0 +1,18 @@
+# omp (oh-my-pi) — ~/.omp/agent/models.yml
+# Gateway must be up: zcredit serve  (health: curl 127.0.0.1:8231/__zcredit/health)
+# Use: omp --model zcredit/GLM-5.3-Flash "..."  or  /model zcredit/GLM-5.4
+providers:
+  zcredit:
+    baseUrl: http://127.0.0.1:8231/api/anthropic
+    apiKey: zcredit
+    api: anthropic-messages
+    models:
+      - id: GLM-5.3-Flash
+        name: GLM-5.3-Flash (zcredit)
+        reasoning: true
+      - id: GLM-5.4
+        name: GLM-5.4 (zcredit)
+        reasoning: true
+      - id: GLM-5.3
+        name: GLM-5.3 (zcredit)
+        reasoning: true
